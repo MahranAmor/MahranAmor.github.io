@@ -138,7 +138,7 @@
                 <span class="stat-label" data-i18n="stat_internships">AI &amp; Data Internships</span>
             </div>
             <div class="stat">
-                <span class="stat-number" data-count="6" data-suffix="+">0</span>
+                <span class="stat-number" data-count="7" data-suffix="+">0</span>
                 <span class="stat-label" data-i18n="stat_projects">Featured Projects</span>
             </div>
             <div class="stat">
@@ -233,6 +233,69 @@
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/githubactions.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">GitHub Actions</span>
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/nextdotjs.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Next.js</span>
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/typescript.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">TypeScript</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ---------- MLOps fraud detection ---------- -->
+            <article class="project-card reveal">
+                <div class="project-visual">
+                    <img class="project-img" src="images/fraud-detection.svg" alt="CT/CD pipeline promoting the best fraud model by ROC-AUC"
+                         loading="lazy" onerror="this.remove()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"></path>
+                        <path d="M12 8v4"></path>
+                        <circle cx="12" cy="15.5" r="0.8"></circle>
+                    </svg>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-meta">
+                        <span data-i18n="p7_meta">MLOps &middot; FinTech</span>
+                    </div>
+
+                    <h3 class="project-title" data-i18n="p7_title">MLOps Fraud Detection Platform</h3>
+
+                    <p class="project-desc" data-i18n="p7_desc">
+                        An end-to-end fraud detection platform whose models retrain, compete and redeploy
+                        themselves through a CT/CD pipeline, with drift and data-quality checks guarding
+                        every release.
+                    </p>
+
+                    <ul class="project-points">
+                        <li data-i18n="p7_b1">
+                            Built a <strong>FastAPI</strong> inference service and a <strong>Streamlit</strong>
+                            interface, orchestrated as containerised micro-services with
+                            <strong>Docker Compose</strong>.
+                        </li>
+                        <li data-i18n="p7_b2">
+                            Automated the model lifecycle in a <strong>Jenkins CT/CD pipeline</strong>:
+                            retraining of RandomForest, XGBoost, LightGBM and CatBoost, <strong>ROC-AUC</strong>
+                            comparison, promotion of the best run to the model registry, and redeployment.
+                        </li>
+                        <li data-i18n="p7_b3">
+                            Tracked experiments and model versions with <strong>MLflow/DagsHub</strong>,
+                            versioned datasets with <strong>DVC</strong>, and guarded quality with
+                            <strong>Evidently AI</strong> drift monitoring, <strong>DeepChecks</strong>
+                            validation and <strong>PyTest</strong> suites.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/python.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Python</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/mlflow.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">MLflow</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/jenkins.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Jenkins</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/dvc.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">DVC</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/fastapi.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">FastAPI</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/docker.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Docker</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/streamlit.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Streamlit</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/scikitlearn.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">scikit-learn</span>
+                        <span class="tag">XGBoost</span>
+                        <span class="tag">LightGBM</span>
+                        <span class="tag">CatBoost</span>
+                        <span class="tag">Evidently AI</span>
+                        <span class="tag">DeepChecks</span>
+                        <span class="tag">PyTest</span>
                     </div>
                 </div>
             </article>

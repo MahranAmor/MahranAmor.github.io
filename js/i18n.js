@@ -45,6 +45,13 @@
       p1_b3: 'Évaluations comparatives de LLM médicaux et de modèles de reconnaissance vocale open source &mdash; <strong>MedGemma, Llama, Qwen, Whisper Large-v3 et faster-whisper</strong> &mdash; selon des critères de performance et d’intégration.',
       p1_b4: 'Intégration de <strong>faster-whisper</strong> dans le workflow agentique, transformant les requêtes cliniques orales en texte structuré pour la classification des requêtes, la recherche et le raisonnement du LLM en aval.',
 
+      p7_meta: 'MLOps &middot; FinTech',
+      p7_title: 'Plateforme MLOps de détection de fraude',
+      p7_desc: 'Une plateforme de détection de fraude de bout en bout dont les modèles se réentraînent, se comparent et se redéploient via un pipeline CT/CD, avec des contrôles de dérive et de qualité des données à chaque mise en production.',
+      p7_b1: 'Développement d’un service d’inférence <strong>FastAPI</strong> et d’une interface <strong>Streamlit</strong>, orchestrés en micro-services conteneurisés avec <strong>Docker Compose</strong>.',
+      p7_b2: 'Automatisation du cycle de vie des modèles dans un <strong>pipeline CT/CD Jenkins</strong> : réentraînement de RandomForest, XGBoost, LightGBM et CatBoost, comparaison par <strong>ROC-AUC</strong>, promotion du meilleur run dans le registre de modèles, puis redéploiement.',
+      p7_b3: 'Suivi des expériences et des versions de modèles avec <strong>MLflow/DagsHub</strong>, versionnage des jeux de données avec <strong>DVC</strong>, et contrôle qualité via la surveillance de dérive <strong>Evidently AI</strong>, la validation <strong>DeepChecks</strong> et des suites <strong>PyTest</strong>.',
+
       p2_meta: 'Deep learning &middot; Imagerie médicale',
       p2_title: 'GlioScan &mdash; Segmentation 3D de tumeurs cérébrales',
       p2_desc: 'Segmentation multi-classes de tumeurs cérébrales à partir d’IRM multimodales, fondée sur des U-Nets 2D et 3D en PyTorch et exposée via une interface FastAPI.',
@@ -190,6 +197,13 @@
       p1_b2: 'Entwicklung einer medizinischen Retrieval-Pipeline aus <strong>hybrider Suche, Reranking, korrigierendem RAG (CRAG), Query-Routing und fachgebietsbewusstem Retrieval</strong> für belegte Antworten.',
       p1_b3: 'Vergleichende Evaluierung quelloffener medizinischer LLMs und Speech-to-Text-Modelle &mdash; <strong>MedGemma, Llama, Qwen, Whisper Large-v3 und faster-whisper</strong> &mdash; nach Leistungs- und Integrationskriterien.',
       p1_b4: 'Integration von <strong>faster-whisper</strong> in den agentischen Workflow: gesprochene klinische Anfragen werden in strukturierten Text überführt, als Grundlage für Query-Klassifikation, Retrieval und LLM-gestütztes Schlussfolgern.',
+
+      p7_meta: 'MLOps &middot; FinTech',
+      p7_title: 'MLOps-Plattform zur Betrugserkennung',
+      p7_desc: 'Eine End-to-End-Plattform zur Betrugserkennung, deren Modelle sich über eine CT/CD-Pipeline selbst neu trainieren, vergleichen und ausrollen &mdash; abgesichert durch Drift- und Datenqualitätsprüfungen bei jedem Release.',
+      p7_b1: 'Aufbau eines <strong>FastAPI</strong>-Inferenzdienstes und einer <strong>Streamlit</strong>-Oberfläche, orchestriert als containerisierte Microservices mit <strong>Docker Compose</strong>.',
+      p7_b2: 'Automatisierung des Modell-Lebenszyklus in einer <strong>Jenkins-CT/CD-Pipeline</strong>: Neutraining von RandomForest, XGBoost, LightGBM und CatBoost, Vergleich per <strong>ROC-AUC</strong>, Übernahme des besten Laufs in die Model Registry und erneutes Deployment.',
+      p7_b3: 'Experiment- und Modellversionierung mit <strong>MLflow/DagsHub</strong>, Datensatzversionierung mit <strong>DVC</strong> sowie Qualitätssicherung durch <strong>Evidently-AI</strong>-Drift-Monitoring, <strong>DeepChecks</strong>-Validierung und <strong>PyTest</strong>-Suites.',
 
       p2_meta: 'Deep Learning &middot; Medizinische Bildgebung',
       p2_title: 'GlioScan &mdash; 3D-Hirntumorsegmentierung',

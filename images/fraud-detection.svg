@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="CT/CD pipeline retraining fraud models and promoting the best one by ROC-AUC">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062730"/>
+      <stop offset="1" stop-color="#07131d"/>
+    </linearGradient>
+    <pattern id="fGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#22d3ee" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="360" fill="url(#fBg)"/>
+  <rect width="800" height="360" fill="url(#fGrid)"/>
+
+  <!-- CT/CD pipeline: data -> train -> compare -> registry -> deploy -->
+  <g font-family="'JetBrains Mono',ui-monospace,monospace" font-size="11" fill="#8fdfea" letter-spacing="1.2">
+    <path d="M118 70v220" stroke="#22d3ee" stroke-opacity=".4" stroke-width="2" stroke-dasharray="5 7"/>
+
+    <g transform="translate(118 70)">
+      <circle r="13" fill="#0a1f28" stroke="#22d3ee" stroke-width="2.5"/>
+      <circle r="4" fill="#22d3ee"/>
+      <text x="28" y="4">DVC DATA</text>
+    </g>
+    <g transform="translate(118 125)">
+      <circle r="13" fill="#0a1f28" stroke="#22d3ee" stroke-width="2.5"/>
+      <circle r="4" fill="#22d3ee"/>
+      <text x="28" y="4">RETRAIN</text>
+    </g>
+    <g transform="translate(118 180)">
+      <circle r="13" fill="#0a1f28" stroke="#5eead4" stroke-width="2.5"/>
+      <circle r="4" fill="#5eead4"/>
+      <text x="28" y="4">COMPARE</text>
+    </g>
+    <g transform="translate(118 235)">
+      <circle r="13" fill="#0a1f28" stroke="#5eead4" stroke-width="2.5"/>
+      <circle r="4" fill="#5eead4"/>
+      <text x="28" y="4">REGISTRY</text>
+    </g>
+    <g transform="translate(118 290)">
+      <circle r="15" fill="#5eead4" fill-opacity=".2" stroke="#5eead4" stroke-width="2.5"/>
+      <path d="M-6 0l4 4 8-8" fill="none" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="28" y="4">DEPLOY</text>
+    </g>
+  </g>
+
+  <!-- shield with alert, the fraud signal -->
+  <g transform="translate(300 180)">
+    <path d="M0-62l50 21v36c0 32-21 59-50 71-29-12-50-39-50-71v-36z" fill="#0a1f28" stroke="#f87171" stroke-width="3"/>
+    <path d="M0-80l66 28v47c0 42-28 78-66 94-38-16-66-52-66-94v-47z" fill="none" stroke="#f87171" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M0-24v28M0 22v3" stroke="#f87171" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- ROC-AUC leaderboard -->
+  <g transform="translate(420 66)" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" fill="#8fdfea">
+    <rect width="332" height="228" rx="14" fill="#0a1f28" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2"/>
+    <text x="24" y="38" font-size="13" letter-spacing="1.6">ROC-AUC LEADERBOARD</text>
+
+    <text x="24" y="72">CATBOOST</text>
+    <rect x="24" y="80" width="284" height="12" rx="6" fill="#22d3ee" fill-opacity=".12"/>
+    <rect x="24" y="80" width="262" height="12" rx="6" fill="#5eead4" fill-opacity=".9"/>
+
+    <text x="24" y="114">LIGHTGBM</text>
+    <rect x="24" y="122" width="284" height="12" rx="6" fill="#22d3ee" fill-opacity=".12"/>
+    <rect x="24" y="122" width="246" height="12" rx="6" fill="#22d3ee" fill-opacity=".7"/>
+
+    <text x="24" y="156">XGBOOST</text>
+    <rect x="24" y="164" width="284" height="12" rx="6" fill="#22d3ee" fill-opacity=".12"/>
+    <rect x="24" y="164" width="238" height="12" rx="6" fill="#22d3ee" fill-opacity=".7"/>
+
+    <text x="24" y="198">RANDOMFOREST</text>
+    <rect x="24" y="206" width="284" height="12" rx="6" fill="#22d3ee" fill-opacity=".12"/>
+    <rect x="24" y="206" width="214" height="12" rx="6" fill="#22d3ee" fill-opacity=".7"/>
+  </g>
+
+  <!-- stack badge -->
+  <g transform="translate(420 306)">
+    <rect width="332" height="34" rx="17" fill="#0a1f28" stroke="#5eead4" stroke-opacity=".5" stroke-width="1.6"/>
+    <circle cx="26" cy="17" r="5" fill="#5eead4"/>
+    <text x="44" y="22" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="12" fill="#8fdfea" letter-spacing="1.2">MLFLOW · JENKINS · EVIDENTLY</text>
+  </g>
+</svg>

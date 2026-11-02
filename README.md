@@ -56,6 +56,7 @@ same name:
 | File | Card |
 |---|---|
 | `images/youri.svg` | YouRi - Agentic RAG Medical Assistant |
+| `images/fraud-detection.svg` | MLOps Fraud Detection Platform |
 | `images/glioscan.svg` | GlioScan - 3D Brain Tumor Segmentation |
 | `images/5g-monitoring.svg` | Real-Time Anomaly Detection in 5G Networks |
 | `images/breast-cancer.svg` | Breast Cancer Detection with CNNs |
@@ -67,8 +68,8 @@ Landscape images work best (roughly 2:1, at least 800px wide). `.png` and
 
 ## Technology logos
 
-Tag pills carry real brand marks, vendored as SVGs in `images/icons/` (~147 KB
-for 38 logos) rather than hot-linked, so the site has no third-party runtime
+Tag pills carry real brand marks, vendored as SVGs in `images/icons/` (~104 KB
+for 50 logos) rather than hot-linked, so the site has no third-party runtime
 dependency. Sources: [Simple Icons](https://simpleicons.org) (CC0) and
 [Devicon](https://devicon.dev) (MIT) for marks Simple Icons has retired.
 
