@@ -240,7 +240,7 @@
             <!-- ---------- MLOps fraud detection ---------- -->
             <article class="project-card reveal">
                 <div class="project-visual">
-                    <img class="project-img" src="images/fraud-detection.svg" alt="CT/CD pipeline promoting the best fraud model by ROC-AUC"
+                    <img class="project-img" src="images/fraud-detection.svg" alt="CT/CD pipeline promoting the best fraud model by PR-AUC"
                          loading="lazy" onerror="this.remove()">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"></path>
@@ -264,14 +264,14 @@
 
                     <ul class="project-points">
                         <li data-i18n="p7_b1">
-                            Built a <strong>FastAPI</strong> inference service and a <strong>Streamlit</strong>
-                            interface, orchestrated as containerised micro-services with
-                            <strong>Docker Compose</strong>.
+                            Built a <strong>FastAPI</strong> inference service and a <strong>Next.js</strong>
+                            interface, containerised with <strong>Docker</strong> and deployed on
+                            <strong>Kubernetes</strong> with automatic rollback and <strong>Prometheus</strong> monitoring.
                         </li>
                         <li data-i18n="p7_b2">
                             Automated the model lifecycle in a <strong>Jenkins CT/CD pipeline</strong>:
-                            retraining of RandomForest, XGBoost, LightGBM and CatBoost, <strong>ROC-AUC</strong>
-                            comparison, promotion of the best run to the model registry, and redeployment.
+                            drift-triggered retraining of RandomForest, XGBoost, LightGBM and CatBoost, <strong>PR-AUC</strong>
+                            champion / challenger comparison, a scenario test on real frauds, promotion to the model registry, and redeployment.
                         </li>
                         <li data-i18n="p7_b3">
                             Tracked experiments and model versions with <strong>MLflow/DagsHub</strong>,
@@ -288,7 +288,9 @@
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/dvc.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">DVC</span>
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/fastapi.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">FastAPI</span>
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/docker.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Docker</span>
-                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/streamlit.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Streamlit</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/nextdotjs.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Next.js</span>
+                        <span class="tag">Kubernetes</span>
+                        <span class="tag">Prometheus</span>
                         <span class="tag has-logo"><img class="tag-logo" src="images/icons/scikitlearn.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">scikit-learn</span>
                         <span class="tag">XGBoost</span>
                         <span class="tag">LightGBM</span>
@@ -296,6 +298,117 @@
                         <span class="tag">Evidently AI</span>
                         <span class="tag">DeepChecks</span>
                         <span class="tag">PyTest</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ---------- TalentMatch AI ---------- -->
+            <article class="project-card reveal">
+                <div class="project-visual">
+                    <img class="project-img" src="images/talentmatch.jpg" alt="TalentMatch AI home page with candidate and recruiter spaces"
+                         loading="lazy" onerror="this.remove()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6"></path><path d="M15 11l2 2 4-4"></path><path d="M13 20c0-2.2 1.8-4 4-4h1"></path>
+                    </svg>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-meta">
+                        <span data-i18n="p8_meta">LLM &middot; NLP &middot; Multi-agent</span>
+                    </div>
+
+                    <h3 class="project-title" data-i18n="p8_title">TalentMatch AI &mdash; Multi-Agent Recruitment Copilot</h3>
+
+                    <p class="project-desc" data-i18n="p8_desc">
+                        A local multi-agent assistant for the Tunisian and French job markets: from a CV to a verified application for candidates, and from a brief to an explained, bias-audited ranking for recruiters. Runs entirely on one 6 GB GPU. Team project with Mohamed Adam Ghorbel.
+                    </p>
+
+                    <ul class="project-points">
+                        <li data-i18n="p8_b1">
+                            Built 7 agents: CV profiling coded in <strong>ESCO</strong>, hybrid offer search (<strong>BM25 + dense, RRF</strong>), <strong>LightGBM</strong> lambdarank fit scoring, RAG application writing, inclusive offer writing, explained ranking and a counterfactual bias audit.
+                        </li>
+                        <li data-i18n="p8_b2">
+                            Checked every generated sentence against the CV with an <strong>NLI verifier</strong> (mDeBERTa): unsupported sentences fell from 34&nbsp;% to <strong>8.5&nbsp;%</strong>.
+                        </li>
+                        <li data-i18n="p8_b3">
+                            Benchmarked each agent on development data, then scored it once on a sealed test (offer search NDCG@10 <strong>+11&nbsp;%</strong>); shipped as a <strong>FastAPI</strong> + <strong>React</strong> app with accounts, SQLite and 180 automated tests.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/python.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Python</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/pytorch.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">PyTorch</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/huggingface.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Hugging Face</span>
+                        <span class="tag">Ollama · Qwen 2.5</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/fastapi.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">FastAPI</span>
+                        <span class="tag">React</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/typescript.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">TypeScript</span>
+                        <span class="tag">LightGBM</span>
+                        <span class="tag">BGE-M3</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">NLI</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/MahranAmor/Ai-Talent-Match" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
+                            </svg>
+                            <span data-i18n="link_source">View source</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ---------- Fall detection ---------- -->
+            <article class="project-card reveal">
+                <div class="project-visual">
+                    <img class="project-img" src="images/fall-detection.jpg" alt="Skeleton model raising a fall alarm on a person lying on the floor"
+                         loading="lazy" onerror="this.remove()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="4.5" r="1.8"></circle><path d="M12 7v5l-4 4"></path><path d="M12 12l4 3"></path><path d="M3 21h18"></path>
+                    </svg>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-meta">
+                        <span data-i18n="p9_meta">Computer Vision &middot; Healthcare</span>
+                    </div>
+
+                    <h3 class="project-title" data-i18n="p9_title">Fall Detection from Video</h3>
+
+                    <p class="project-desc" data-i18n="p9_desc">
+                        Detects falls in video and raises the alarm in real time, with a model chosen for how well it works in rooms, cameras and people it has never seen.
+                    </p>
+
+                    <ul class="project-points">
+                        <li data-i18n="p9_b1">
+                            Compared traditional descriptors (<strong>HOG, LBP, SIFT</strong> with KNN, SVM, Random Forest) against <strong>CNNs</strong> and skeleton models (rules, <strong>LSTM</strong>, graph network).
+                        </li>
+                        <li data-i18n="p9_b2">
+                            Tested the best methods on <strong>3 extra datasets</strong>: the skeleton LSTM classifies <strong>82&ndash;90&nbsp;%</strong> of unseen videos correctly, while image models trained on one room drop to chance level.
+                        </li>
+                        <li data-i18n="p9_b3">
+                            Delivered a real-time demo (<strong>MediaPipe</strong> pose + LSTM) for a video file, a folder or a live camera, with an alarm and a live fall-score curve.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/python.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Python</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/pytorch.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">PyTorch</span>
+                        <span class="tag">MediaPipe</span>
+                        <span class="tag">YOLOv8</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/scikitlearn.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">scikit-learn</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/MahranAmor/UR-Fall-Detection" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
+                            </svg>
+                            <span data-i18n="link_source">View source</span>
+                        </a>
                     </div>
                 </div>
             </article>
@@ -427,6 +540,59 @@
 
                     <div class="project-links">
                         <a href="https://github.com/MahranAmor/Intelligent-Monitoring-and-Anomaly-Detection-in-5G-Networks" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
+                            </svg>
+                            <span data-i18n="link_source">View source</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ---------- Bitcoin GML ---------- -->
+            <article class="project-card reveal">
+                <div class="project-visual">
+                    <img class="project-img" src="images/bitcoin-gml.svg" alt="Bitcoin transaction graph with licit and illicit nodes"
+                         loading="lazy" onerror="this.remove()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="6" cy="6" r="2"></circle><circle cx="18" cy="7" r="2"></circle><circle cx="12" cy="17" r="2.4"></circle><path d="M7.7 7.2l2.9 7.9M16.5 8.6l-3.2 6.5M8 6.2h8"></path>
+                    </svg>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-meta">
+                        <span data-i18n="p10_meta">Graph ML &middot; FinTech</span>
+                    </div>
+
+                    <h3 class="project-title" data-i18n="p10_title">Bitcoin GML &mdash; Illicit Transaction Detection</h3>
+
+                    <p class="project-desc" data-i18n="p10_desc">
+                        Node classification on the Elliptic Bitcoin graph (203,769 transactions, 49 time steps) with a temporal split that trains on the past and tests on the future. Team project with Mohamed Adam Ghorbel.
+                    </p>
+
+                    <ul class="project-points">
+                        <li data-i18n="p10_b1">
+                            Compared graph centralities, <strong>DeepWalk / node2vec</strong> embeddings and <strong>GCN, GraphSAGE and GAT</strong> (5 seeds each) under the same split and metric.
+                        </li>
+                        <li data-i18n="p10_b2">
+                            Best illicit F1 <strong>0.830</strong> (Random Forest on all features); GraphSAGE embeddings + Random Forest reach 0.818.
+                        </li>
+                        <li data-i18n="p10_b3">
+                            Showed that every model collapses after the dark-market shutdown at time step 43, backed by an overfitting check and drift tests.
+                        </li>
+                    </ul>
+
+                    <div class="tags">
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/python.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">Python</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/pytorch.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">PyTorch</span>
+                        <span class="tag">PyTorch Geometric</span>
+                        <span class="tag">NetworkX</span>
+                        <span class="tag has-logo"><img class="tag-logo" src="images/icons/scikitlearn.svg" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">scikit-learn</span>
+                        <span class="tag">GraphSAGE · GCN · GAT</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://github.com/MahranAmor/bitcoin-gml" target="_blank" rel="noopener noreferrer">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.77-1.34-1.77-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path>
                             </svg>
