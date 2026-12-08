@@ -23,8 +23,8 @@
       nav_activities: 'Associatif', nav_recommendation: 'Recommandation', nav_contact: 'Contact',
 
       hero_badge: 'Ouvert aux stages et aux opportunités de jeune diplômé',
-      hero_role_lead: 'Élève ingénieur en Data Science &amp; ',
-      hero_role_accent: 'passionné de MLOps',
+      hero_role_lead: 'Ingénieur IA &amp; ',
+      hero_role_accent: 'MLOps',
       hero_sub: 'Élève ingénieur en dernière année de Data Science à l’ENET’Com, je conçois des systèmes d’IA prêts pour la production &mdash; architectures RAG agentiques, modèles de deep learning et pipelines de données en temps réel. Ce qui m’intéresse, c’est ce qui rend l’IA réellement utilisable : des réponses sourcées, des pipelines respectueux de la vie privée et une inférence assez rapide pour être déployée.',
 
       btn_work: 'Voir mes projets', btn_cv: 'Télécharger le CV', btn_contact: 'Me contacter',
@@ -194,8 +194,8 @@
       nav_activities: 'Engagement', nav_recommendation: 'Empfehlung', nav_contact: 'Kontakt',
 
       hero_badge: 'Offen für Praktika und Einstiegspositionen',
-      hero_role_lead: 'Data-Science-Student &amp; ',
-      hero_role_accent: 'MLOps-Enthusiast',
+      hero_role_lead: 'KI- &amp; ',
+      hero_role_accent: 'MLOps-Engineer',
       hero_sub: 'Data-Science-Student im Abschlussjahr an der ENET’Com. Ich entwickle produktionsreife KI-Systeme &mdash; agentische RAG-Architekturen, Deep-Learning-Modelle und Echtzeit-Datenpipelines. Mich interessiert vor allem, was KI in der Praxis nutzbar macht: belegbare Antworten, datenschutzkonforme Pipelines und Inferenz, die schnell genug für den Produktivbetrieb ist.',
 
       btn_work: 'Projekte ansehen', btn_cv: 'Lebenslauf herunterladen', btn_contact: 'Kontakt aufnehmen',
