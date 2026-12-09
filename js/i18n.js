@@ -76,7 +76,7 @@
       p2_b1: 'Développement de modèles de deep learning <strong>U-Net 2D et 3D</strong> pour la segmentation multi-classes de tumeurs cérébrales à partir d’IRM multimodales, en PyTorch.',
       p2_b2: 'Conception du pipeline de prétraitement d’imagerie médicale : <strong>traitement NIfTI, normalisation z-score, recadrage spatial, redimensionnement en profondeur</strong> et préparation des données volumétriques.',
       p2_b3: 'Optimisation de l’entraînement avec <strong>perte Dice + entropie croisée, ordonnancement cosinus du taux d’apprentissage et précision mixte (AMP)</strong>, avec séparation au niveau patient pour éviter toute fuite de données.',
-      p2_b4: 'Évaluation par <strong>scores Dice sur les régions Whole Tumor, Tumor Core et Enhancing Tumor</strong>, et déploiement de l’inférence via une interface FastAPI.',
+      p2_b4: 'Évaluation par <strong>scores Dice sur les régions Whole Tumor, Tumor Core et Enhancing Tumor</strong> &mdash; le U-Net 3D atteint un <strong>Dice moyen de 0,942</strong> &mdash; et déploiement de l’inférence via une interface FastAPI.',
 
       p3_meta: 'Ingénierie des données &middot; MLOps',
       p3_title: 'Surveillance et détection d’anomalies en temps réel dans les réseaux 5G',
@@ -247,7 +247,7 @@
       p2_b1: 'Entwicklung von <strong>2D- und 3D-U-Net</strong>-Deep-Learning-Modellen zur mehrklassigen Hirntumorsegmentierung aus multimodalen MRT-Aufnahmen mit PyTorch.',
       p2_b2: 'Aufbau der Vorverarbeitungspipeline für medizinische Bilddaten: <strong>NIfTI-Verarbeitung, z-Score-Normalisierung, räumliches Zuschneiden, Tiefen-Resizing</strong> und volumetrische Datenaufbereitung.',
       p2_b3: 'Optimiertes Training mit <strong>Dice- plus Kreuzentropie-Verlust, Cosine-Learning-Rate-Scheduling und Mixed-Precision (AMP)</strong>, mit patientenweiser Datenaufteilung gegen Data Leakage.',
-      p2_b4: 'Evaluierung über <strong>Dice-Scores für Whole Tumor, Tumor Core und Enhancing Tumor</strong> sowie Bereitstellung der Inferenz über eine FastAPI-Schnittstelle.',
+      p2_b4: 'Evaluierung über <strong>Dice-Scores für Whole Tumor, Tumor Core und Enhancing Tumor</strong> &mdash; das 3D-U-Net erreicht einen <strong>mittleren Dice von 0,942</strong> &mdash; sowie Bereitstellung der Inferenz über eine FastAPI-Schnittstelle.',
 
       p3_meta: 'Data Engineering &middot; MLOps',
       p3_title: 'Echtzeit-Überwachung und Anomalieerkennung in 5G-Netzen',
