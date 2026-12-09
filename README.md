@@ -8,9 +8,10 @@ no dependencies, no framework — open `index.html` and it runs.
 ```
 index.html          all page content (edit your text here)
 styles/main.css     design tokens + all styling
+js/i18n.js          FR / DE translations
 js/script.js        theme toggle, mobile nav, scroll spy, counters, reveal animations
-assets/             put Mahrane_AMOR_CV.pdf here for the "Download CV" button
-images/             optional project screenshots
+assets/             Mahrane_AMOR_CV.pdf, served by the "Download CV" button
+images/             project covers (SVG or screenshots) and icons/ for tech logos
 ```
 
 ## Run locally
@@ -38,9 +39,10 @@ change the title, description, bullet points and tags.
 
 ## Still to do
 
-- [ ] Drop your CV PDF at `assets/Mahrane_AMOR_CV.pdf`
+- [x] CV PDF at `assets/Mahrane_AMOR_CV.pdf`
 - [x] GitHub profile link (github.com/MahranAmor)
-- [x] Repo links for 5G Anomaly Detection, Road Accident Severity, GlioScan, Tayara Scraper
+- [x] Repo links for every project with a public repo (MLOps Fraud Detection, TalentMatch AI,
+      GlioScan, Fall Detection, 5G Anomaly Detection, Bitcoin GML, Road Accident Severity, Tayara Scraper)
 - [ ] Repo link for Breast Cancer Detection (no matching repo on the profile yet)
 - [ ] Optional: live demo links for GlioScan's FastAPI UI
 - [x] Project cover art in `images/` (generated SVGs - see below)
@@ -48,7 +50,7 @@ change the title, description, bullet points and tags.
 ## Project cover images
 
 Each project card shows the cover file below if it exists in `images/`, and
-falls back to the gradient + icon header if the file is missing. The shipped
+falls back to the gradient + icon header if the file is missing. Most shipped
 covers are hand-written SVGs, so they stay sharp at any size and cost a few KB
 each. Replace any of them with a real screenshot by dropping in a file of the
 same name:
@@ -57,8 +59,11 @@ same name:
 |---|---|
 | `images/youri.svg` | YouRi - Agentic RAG Medical Assistant |
 | `images/fraud-detection.svg` | MLOps Fraud Detection Platform |
+| `images/talentmatch.jpg` | TalentMatch AI - Multi-Agent Recruitment Assistant |
 | `images/glioscan.svg` | GlioScan - 3D Brain Tumor Segmentation |
+| `images/fall-detection.jpg` | Fall Detection from Video |
 | `images/5g-monitoring.svg` | Real-Time Anomaly Detection in 5G Networks |
+| `images/bitcoin-gml.svg` | Illicit Bitcoin Transaction Detection |
 | `images/breast-cancer.svg` | Breast Cancer Detection with CNNs |
 | `images/road-accident.svg` | Prediction of Road Accident Severity |
 | `images/tayara-scraper.svg` | Tayara.tn Vehicle Scraper |
