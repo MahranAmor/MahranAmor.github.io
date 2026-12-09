@@ -92,6 +92,7 @@
       p4_b1: 'Collecte et prétraitement des données : valeurs manquantes, encodage des variables catégorielles, puis <strong>analyse exploratoire</strong> pour isoler les facteurs de gravité.',
       p4_b2: 'Construction et optimisation de modèles de <strong>régression logistique, forêt aléatoire et XGBoost</strong>.',
       p4_b3: 'Évalués sur l’exactitude, le score F1 et l’AUC-ROC ; déployés via Docker + CI/CD sur Azure.',
+      p4_b4: 'XGBoost optimisé pour le rappel sur <strong>55k accidents en France (2022)</strong> : il détecte <strong>82&nbsp;% des accidents graves contre 45&nbsp;%</strong> pour le modèle de base, au prix d’une exactitude passant de 0,89 à 0,83.',
 
       p5_meta: 'Vision par ordinateur &middot; Imagerie médicale',
       p5_title: 'Détection du cancer du sein par CNN',
@@ -263,6 +264,7 @@
       p4_b1: 'Datenerhebung und -aufbereitung: fehlende Werte, Kodierung kategorialer Merkmale, anschließend <strong>explorative Datenanalyse</strong> zur Bestimmung der Einflussfaktoren.',
       p4_b2: 'Aufbau und Feinabstimmung von <strong>logistischer Regression, Random Forest und XGBoost</strong>.',
       p4_b3: 'Bewertet anhand von Accuracy, F1-Score und ROC-AUC; Deployment über Docker und CI/CD auf Azure.',
+      p4_b4: 'XGBoost auf Recall optimiert, mit <strong>55k Unfällen in Frankreich (2022)</strong>: Es erkennt <strong>82&nbsp;% der schweren Unfälle statt 45&nbsp;%</strong> beim Basismodell, bei einer Accuracy, die von 0,89 auf 0,83 sinkt.',
 
       p5_meta: 'Computer Vision &middot; Medizinische Bildgebung',
       p5_title: 'Brustkrebserkennung mit CNNs',
